@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.68",
-    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.68/MrOneEditUPYTB_Setup_1.12.68.exe",
-    "notes":  "- Ưu tiên xuất TURBO (nhanh hơn nhiều, file nhẹ hơn) cho Auto thường + công chiếu: MC / hiệu ứng dài tự lặp 2 phút đầu nên Turbo chạy được gần như mọi video; ngưỡng hạ còn 2 vòng lặp.\n- Không chạy Turbo thì nhật ký ghi rõ lý do; Mẫu render có chú thích.\n- Sửa lỗi WinError 10061 (máy từ chối kết nối) do proxy/VPN cũ đã tắt: tool tự bỏ proxy và thử lại, vẫn lỗi thì báo cách xử lý.\n- Chống lỡ công chiếu: quét bù ngoài khung giờ (mở tool là quét, 30 phút/lần) bắt công chiếu đã xong trong 24 giờ qua; công chiếu xong luôn được nhận ra; video lỗi/kẹt không còn chặn video mới.\n- Báo Telegram khi quét kênh nguồn lỗi liên tục, hoặc công chiếu quá giờ mà chưa làm / chưa đăng.\n- Tab Đã render luôn giữ 250 video gần nhất.\n- Gồm toàn bộ sửa lỗi 1.12.66 (hết kẹt 100%, tự xóa nền đen MC, font Jolly, giao diện Auto nhẹ).",
-    "sha256":  "7979f6c1731d0e09f5263cdcb7d9cec34f94995e98347ae8fb2553351bbd94e1"
+    "version":  "1.12.70",
+    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.70/MrOneEditUPYTB_Setup_1.12.70.exe",
+    "notes":  "- Key MrOneEditUPYTB (cả 2 phần) nhập 1 lần dùng cho cả Editor + Đăng YouTube: hết lỗi mở Đăng YouTube bị bắt nhập lại key (phần đăng tự chạy cùng Windows lúc card mạng chưa sẵn sàng).\n- Admin: mã máy đã có key còn dùng được → hiện ngay và gợi ý dùng lại key cũ.\n- Sửa lỗi key tự bung ra sau mất điện / tắt máy đột ngột; key cũ vẫn dùng được, không phải cấp lại.\n- Mất điện không còn làm mất key / cài đặt; màn nhập key có lý do rõ + nút Copy chẩn đoán.\n- Hỗ trợ 2–3 máy chủ tạo key (dùng chung 1 khóa).\n- Gồm toàn bộ nâng cấp 1.12.68: ưu tiên Turbo, chống lỡ công chiếu, sửa lỗi proxy 10061.",
+    "sha256":  "6777e61ff799d04f25e963ea9f2bb41cdcc9d731eee02b1a23fde8bbcd317dab"
 }
