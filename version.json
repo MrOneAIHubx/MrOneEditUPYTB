@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.70",
-    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.70/MrOneEditUPYTB_Setup_1.12.70.exe",
-    "notes":  "- Key MrOneEditUPYTB (cả 2 phần) nhập 1 lần dùng cho cả Editor + Đăng YouTube: hết lỗi mở Đăng YouTube bị bắt nhập lại key (phần đăng tự chạy cùng Windows lúc card mạng chưa sẵn sàng).\n- Admin: mã máy đã có key còn dùng được → hiện ngay và gợi ý dùng lại key cũ.\n- Sửa lỗi key tự bung ra sau mất điện / tắt máy đột ngột; key cũ vẫn dùng được, không phải cấp lại.\n- Mất điện không còn làm mất key / cài đặt; màn nhập key có lý do rõ + nút Copy chẩn đoán.\n- Hỗ trợ 2–3 máy chủ tạo key (dùng chung 1 khóa).\n- Gồm toàn bộ nâng cấp 1.12.68: ưu tiên Turbo, chống lỡ công chiếu, sửa lỗi proxy 10061.",
-    "sha256":  "6777e61ff799d04f25e963ea9f2bb41cdcc9d731eee02b1a23fde8bbcd317dab"
+    "version":  "1.12.71",
+    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.71/MrOneEditUPYTB_Setup_1.12.71.exe",
+    "notes":  "- Tối đa 4 máy chủ tạo key (mỗi máy 1 khóa riêng): key do máy chủ nào tạo cũng dùng được — máy chủ chính offline vẫn cấp key được.\n- Key MrOneEditUPYTB (cả 2 phần) nhập 1 lần dùng cho cả Editor + Đăng YouTube: hết lỗi mở Đăng YouTube bị bắt nhập lại key (phần đăng tự chạy cùng Windows lúc card mạng chưa sẵn sàng).\n- Admin: mã máy đã có key còn dùng được → hiện ngay và gợi ý dùng lại key cũ.\n- Sửa lỗi key tự bung ra sau mất điện / tắt máy đột ngột; key cũ vẫn dùng được, không phải cấp lại.\n- Mất điện không còn làm mất key / cài đặt; màn nhập key có lý do rõ + nút Copy chẩn đoán.\n- Hỗ trợ 2–3 máy chủ tạo key (dùng chung 1 khóa).\n- Gồm toàn bộ nâng cấp 1.12.68: ưu tiên Turbo, chống lỡ công chiếu, sửa lỗi proxy 10061.",
+    "sha256":  "e6c121e9546db4c458970b5ae667d90bc7c77467ab6cc9cafe461a929fb15429"
 }
