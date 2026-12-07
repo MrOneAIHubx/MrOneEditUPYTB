@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.75",
-    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.75/MrOneEditUPYTB_Setup_1.12.75.exe",
-    "notes":  "- Sửa lỗi video công chiếu tự làm bìa: VIDEO NHÂN VẬT (MC) nhảy ra GIỮA màn hình che tên truyện. Giờ MC tự đứng góc dưới ĐỐI DIỆN chữ — tính theo đúng chỗ người trong video MC (video MC cả khung 16:9, người đứng giữa khung cũng đặt đúng góc).\n- Bìa → chỉnh RIÊNG TỪNG DÒNG tên truyện trên khung xem trước: kéo 1 dòng (khung vàng) để dời dòng đó, lăn chuột trên dòng để đổi cỡ dòng đó. Nút \"↺ Dòng chữ\" để về như cũ.\n- Gồm toàn bộ 1.12.74: kéo thả ảnh MC trên bìa, ảnh bìa làm sẵn, sửa lỗi Thêm khung PNG, tối đa 4 máy chủ tạo key.",
-    "sha256":  "a9e8c126b31618dc7450e5e402d40a9e705e797e436d0b53483cd2b5ab10641c"
+    "version":  "1.12.77",
+    "url":  "https://github.com/MrOneAIHubx/MrOneEditUPYTB/releases/download/v1.12.77/MrOneEditUPYTB_Setup_1.12.77.exe",
+    "notes":  "- 🧹 Nút DỌN RÁC (thanh bên trái, Cài đặt → Dọn dẹp ổ đĩa, ⚡ AUTO): xóa bản render thừa + audio đã tải + file tạm; không đụng video trong thư mục kênh / đang chờ đăng.\n- Sửa lỗi đầy ổ: audio tải về (cache_mrone\\audio) trước đây không bao giờ xóa → giờ video làm xong tự xóa audio, audio không dùng quá 3 ngày tự xóa, tổng tối đa 20 GB.\n- Sửa lỗi đầy ổ: mỗi lần render lại 1 video để thêm 1 bản video cũ trong MrOneUpYtb_Data\\source_pipeline → giờ render lại tự bỏ bản cũ; chép sang thư mục kênh xong tự xóa bản trùng; video lỗi / bỏ mốc quá 3 ngày tự xóa bản render.\n- Gồm toàn bộ 1.12.76: vẽ ảnh bằng Muse (ưu tiên ChatGPT / Muse, tự chuyển bên còn lại).",
+    "sha256":  "289cf2771d63265acd2c6e2eede7154f018bbdbb10d8c20e31d3d30ba2a3c225"
 }
